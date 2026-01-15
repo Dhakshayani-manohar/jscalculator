@@ -18,29 +18,28 @@
         }
 
         body {
-             background:#E7F7EC; 
+             background:linear-gradient(45deg,#0a0a0a,#3a4452); 
         }
 
         .calculate {
             width: 400px;
             margin: auto;
-            background:#D4E8E9; 
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(15px);
+            background:transparent; 
             margin: 30px auto;
             padding: 10px;
             border-radius: 20px;
             box-shadow:
-                18px 18px 20px rgba(3, 3, 3, 0.758);
+                10px 3px 15px rgba(113,115,119,0.5);
+            b
 
         }
 
         .btn {
             font-size: 20px;
             font-weight: 700;
-            color: hsla(0, 22%, 91%, 0.899);
+            color:#fff;
             border-radius: 50%;
-            border: px solid transparent;
+            border:none;
             line-height: 1.2px;
             width: 40px;
             height: 40px;
@@ -48,54 +47,57 @@
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            box-shadow:
-                6px 6px 10px rgba(148, 147, 147, 0.4),
-                inset 4px 4px 8px rgba(255, 255, 255, 0.6);
-            background-color: #4e7c8e;    
+            box-shadow:-8px -8px 15px rgba(255,255,255,0.1);
+            background:transparent;    
 
         }
 
         
-        button:active {
+         button:active { 
             box-shadow:
-                inset 8px 8px 10px rgba(219, 215, 215, 0.5);
+                 -8px -8px 15px rgba(255,255,255,0.1);
             border: none;
-            color: rgb(14, 10, 16);
+            color: rgb(248, 248, 248);
             transform: translateY(2px);
+        }
+        button:hover{
+            color: #fff;
+        }
+        .btn:hover{
+            color: #fff;
         }
 
         .btn :active {
              box-shadow:
-                inset 8px 8px 10px rgba(219, 215, 215, 0.5);
+                 -8px -8px 15px rgba(255,255,255,0.1);
             border: none;
-            color: rgb(24, 23, 24);
+            color: rgb(243, 237, 243);
             transform: translateY(2px);
         
-        }
+         } 
 
         button {
             width: 50%;
             height: 40px;
             border-radius: 8px;
             cursor: pointer;
-            color: aliceblue;
-            box-shadow:
-                5px 5px 10px rgba(148, 147, 147, 0.4),
-                inset 3px 3px 6px rgba(255, 255, 255, 0.6);
+            color: #fff;
+            box-shadow:-8px -8px 15px rgba(255,255,255,0.1);
             border: none;
-            background-color: #4e7c8e;
+            background-color:#fb7c14;
         }
 
         .form-control {
             width: 90%;
             height: 40px;
+            border: none;
             border-radius: 8px;
+            font-size:24px;
             cursor: pointer;
             box-shadow:
-                5px 5px 10px rgba(148, 147, 147, 0.4),
-                inset 3px 3px 6px rgba(255, 255, 255, 0.6);
-            border: none;
-             background-color:#4e7c8e;
+                10px 3px 15px rgba(113,115,119,0.5);
+             border: none;
+             background: transparent;
              color:white;
         }
     </style>
@@ -105,7 +107,7 @@
     <div class="container min-vh-100   m-auto  p-3">
         <div class="calculate " id="calculator">
             <div>
-                <h2 class="text-center my-5"> CALCULATOR </h2>
+                <h2 class="text-center my-5 text-light"> CALCULATOR </h2>
             </div>
             <div class="row  info text-center my-5 ">
                 <div class="col-12 d-flex justify-content-center align-items-center m-auto gap-1">
